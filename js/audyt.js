@@ -1,4 +1,4 @@
-/* KapiAccessCheck – przegląd strony HTML: strona w zamkniętej ramce bez skryptów i bez sieci, wyniki z obliczonych stylów */
+/* CappyAccessCheck – przegląd strony HTML: strona w zamkniętej ramce bez skryptów i bez sieci, wyniki z obliczonych stylów */
 (function () {
   'use strict';
   const V = WID, A = window.AUD = {};

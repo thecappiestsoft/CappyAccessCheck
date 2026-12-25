@@ -1,4 +1,4 @@
-/* KapiAccessCheck – barwy: symulacje, kontrast WCAG, OKLab, propozycje kolorów. Bez ekranu, działa też w Node. */
+/* CappyAccessCheck – barwy: symulacje, kontrast WCAG, OKLab, propozycje kolorów. Bez ekranu, działa też w Node. */
 (function (g) {
   'use strict';
   const V = g.WID = {};

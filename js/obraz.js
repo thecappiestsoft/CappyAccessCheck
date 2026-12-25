@@ -1,4 +1,4 @@
-/* KapiAccessCheck – obraz: wczytanie, przeliczanie barw na karcie graficznej (zapas: procesor), przykładowy slajd */
+/* CappyAccessCheck – obraz: wczytanie, przeliczanie barw na karcie graficznej (zapas: procesor), przykładowy slajd */
 (function () {
   'use strict';
   const V = WID, O = window.OBR = {}, plotno = O.plotno = (w, h) => { const c = document.createElement('canvas'); c.width = w; c.height = h; return c; };
