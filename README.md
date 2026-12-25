@@ -1,5 +1,7 @@
 # CappyAccessCheck – czy każdy to odczyta?
 
+🌐 **Opis, zrzuty ekranu i wskazówki dla nauczycieli:** [CappyAccessCheck na CappySoft.pl](https://cappysoft.pl/2026/12/25/cappyaccesscheck/)
+
 **Aplikacja: https://app.cappysoft.pl/CappyAccessCheck/**
 
 Narzędzie dla nauczyciela. Sprawdza slajd, kartę pracy, zdjęcie albo stronę HTML: czy odczytają je osoby z zaburzeniem widzenia barw, uczniowie z ostatniej ławki i osoby z dysleksją.
