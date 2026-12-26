@@ -36,3 +36,11 @@ main:focus { outline: none; } /* fokus programowy po zmianie ekranu */
 /* 1.4.12: zwiększone odstępy między literami i słowami nie wypychają treści poza wąski ekran */
 @media (max-width: 420px) { header .rzad:has(.logo), header .logo, header .logo span { min-width: 0; } header .logo span { overflow-wrap: anywhere; } header .rzad > button { flex: none; } }
 @media (max-width: 350px) { .logo, .logo:hover:not(:disabled) { font-size: .78rem; } }
+
+/* Pipeta z klawiatury: celownik widać tylko wtedy, gdy obraz ma fokus z klawiatury */
+.pip .gora:focus-visible { outline: 4px solid var(--c-focus); outline-offset: -4px; }
+.celow { display: none; position: absolute; width: 30px; height: 30px; margin: -15px 0 0 -15px; box-sizing: border-box; border: 4px solid var(--c-focus); border-radius: 50%; box-shadow: 0 0 0 3px #fff, inset 0 0 0 3px #fff; pointer-events: none; }
+.pip .gora:focus-visible ~ .celow { display: block; }
+
+/* Raport: nagłówki kolumn tylko dla czytnika */
+.rap th { padding: 0; }
