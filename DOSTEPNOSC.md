@@ -24,6 +24,7 @@ Błędy WCAG w axe przed i po poprawkach: 68 → 24 (pozostałe 24 to próbki ko
 - [x] Powiększenie 400% (320 px) bez przewijania strony w poziomie (1.4.10)
 - [x] Zwiększone odstępy tekstu nie psują układu (1.4.12)
 - [x] Cele kliknięcia co najmniej 24 px (2.5.8)
+- [x] Napis można obrysować także z klawiatury: spacja w dwóch rogach ramki (2.1.1)
 
 ## Do zrobienia
 
@@ -31,7 +32,6 @@ Błędy WCAG w axe przed i po poprawkach: 68 → 24 (pozostałe 24 to próbki ko
 
 ## Znane ograniczenia
 
-- Klawiaturą pipeta pobiera kolory po kolei: tekst, potem tło. Obrysowanie całego napisu działa tylko myszą lub dotykiem.
 - Próbki „tak wygląda ten tekst” celowo pokazują za mały kontrast, bo to on jest wynikiem sprawdzania. Obok zawsze jest liczba i ocena słowna. Axe zgłasza je jako błędy.
 - Symulacja widzenia jest obrazem. Czytnik poda jej nazwę, ale nie opisze treści wczytanego slajdu.
 
